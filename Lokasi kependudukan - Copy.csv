@@ -1,0 +1,11 @@
+id,nama_lokasi,jenis,UTM_E,UTM_N,zona
+1,Kantor Kalurahan Sidokarto,Kelurahan,423125, 9140250,49S
+2,Kantor Bupati Sleman,Pemerintahan,428682, 9146989,49S
+3,Kantor Kalurahan Selomartani,Kelurahan,440304, 9145195,49S
+4,Dinas Kependudukan dan Catatan Sipil Kab Sleman,Kependudukan,428941, 9147430,49S
+5,Kantor Kapanewon Gamping,Kecamatan,425074, 9138164,49S
+6,Badan Pusat Statistik Kab Sleman,Kependudukan,427037, 9147205,49S
+7,Kantor Kalurahan Maguwoharjo,Kelurahan,436960, 9139605,49S
+8,Kantor Kapanewon Cangkringan,Kecamatan,439782, 9153383,49S
+9,Kantor Kalurahan Condongcatur,Kelurahan,433284, 9142447,49S
+10,Kantor Kapanewon Minggir,Kecamatan,415312, 9146000,49S

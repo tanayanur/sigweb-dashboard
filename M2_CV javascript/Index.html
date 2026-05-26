@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CV Tanaya Nur Anisa Ubadah</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header id="header">
+    <h1 align="center">TANAYA NUR ANISA UBADAH</h1>
+    <h4 align="center">Mahasiswa Teknologi Survei dan Pemetaan Dasar</h4>
+
+    <button id="darkModeBtn">🌙 Dark Mode</button>
+</header>
+
+<nav>
+    <a href="#profil">Profil</a> |
+    <a href="#pendidikan">Pendidikan</a> |
+    <a href="#pengalaman">Pengalaman</a> |
+    <a href="#hobi">Hobi</a> |
+    <a href="#kontak">Kontak</a>
+</nav>
+
+<section class="kotak" align="center">
+    <img src="fotoku.jpg" width="220" height="210">
+</section>
+
+<section class="kotak" id="profil">
+    <h2>PROFILE</h2>
+    <p>
+        Saya memiliki kemampuan akademik yang baik dalam bidang matematika dan terbiasa berpikir
+        <i>logis dan sistematis</i>. Saya merupakan pribadi yang disiplin, bertanggung jawab,
+        serta memiliki semangat untuk terus mempelajari hal-hal baru. Selain itu saya mampu
+        bekerja sama dalam tim dan memiliki tingkat kepedulian tinggi.
+    </p>
+</section>
+
+<section class="kotak" id="pendidikan">
+    <h2>PENDIDIKAN</h2>
+
+    <table>
+        <tr>
+            <th>Tahun</th>
+            <th>Sekolah</th>
+            <th>Jurusan</th>
+        </tr>
+
+        <tr>
+            <td>2012-2018</td>
+            <td>SD Muhamadiyah Pakem</td>
+            <td>-</td>
+        </tr>
+
+        <tr>
+            <td>2018-2021</td>
+            <td>SMP Negeri 1 Pakem</td>
+            <td>-</td>
+        </tr>
+
+        <tr>
+            <td>2021-2024</td>
+            <td>SMA Negeri 1 Pakem</td>
+            <td>MIPA</td>
+        </tr>
+
+        <tr>
+            <td>2024-Sekarang</td>
+            <td>Universitas Gadjah Mada</td>
+            <td>Teknologi Survei dan Pemetaan Dasar</td>
+        </tr>
+    </table>
+</section>
+
+<section class="kotak" id="pengalaman">
+    <h2>PENGALAMAN</h2>
+
+    <div class="filter">
+        <button onclick="filterPengalaman('all')">Semua</button>
+        <button onclick="filterPengalaman('sertifikat')">Sertifikat</button>
+        <button onclick="filterPengalaman('organisasi')">Organisasi</button>
+    </div>
+
+    <ul>
+        <li class="pengalaman sertifikat">Sertifikat Kompetensi Kepemanduan Ekowisata</li>
+        <li class="pengalaman sertifikat">Sertifikat Pelatihan Kerja Bidang Tata Boga</li>
+        <li class="pengalaman organisasi">Volunteer Relawan Mengajar Kagem Yogyakarta</li>
+        <li class="pengalaman organisasi">Ketua Divisi Kewirausahaan KMDTK 2026/2027</li>
+        <li class="pengalaman organisasi">Divisi Konsumsi event Donor Darah</li>
+        <li class="pengalaman organisasi">Bagian dari Kader Literasi di SMA</li>
+    </ul>
+</section>
+
+<section class="kotak">
+    <h2>KEMAMPUAN</h2>
+
+    <ol>
+        <li>Manajemen waktu</li>
+        <li>Pengolahan data</li>
+        <li>Mudah berbaur (supel)</li>
+        <li>Profesional & Kepemimpinan</li>
+        <li>Praktik Penilaian & Evaluasi</li>
+    </ol>
+</section>
+
+<section class="kotak" id="hobi">
+    <h2>HOBI</h2>
+
+    <ul>
+        <li>Berkebun</li>
+        <li>Memasak</li>
+        <li>Membaca</li>
+        <li>Menyanyi</li>
+    </ul>
+</section>
+
+<section class="kotak" id="kontak">
+    <h2>INFORMASI KONTAK</h2>
+
+    <p>
+        <b>Telepon:</b> 082135553889 <br>
+        <b>Email:</b>
+        <a href="mailto:tanayanuranisa27@gmail.com">
+            tanaya.nuranisa27@gmail.com
+        </a><br>
+
+        <b>Alamat:</b> Kiyaran, Wukirsari, Cangkringan, Sleman, Yogyakarta
+    </p>
+</section>
+
+<section class="kotak">
+    <h2>TANGGAL HARI INI</h2>
+
+    <button onclick="tampilTanggal()">Tampilkan Tanggal</button>
+
+    <p id="tanggal"></p>
+</section>
+
+<section class="kotak">
+    <h2>Pesan Penutup</h2>
+
+    <button onclick="pesanPenutup()">Klik untuk melihat pesan</button>
+
+    <p id="closing"></p>
+</section>
+
+<button onclick="scrollAtas()" id="tombolAtas">Kembali Ke Atas</button>
+
+<footer>
+    <h6>© 2026 Tanaya Nur Anisa Ubadah</h6>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
